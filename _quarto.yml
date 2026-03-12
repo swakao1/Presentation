@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Presentation"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - 03-13-2026.qmd
+
+format:
+  html:
+    theme:
+      - sandstone
+      - brand
+    css: styles.css
+    toc: true
+
+
+

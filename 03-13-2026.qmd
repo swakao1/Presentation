@@ -1,0 +1,58 @@
+---
+title: "Iran War, Trump, and the 2026 Midterm Elections"
+author: "Shinya Wakao"
+institutions: "College of the Mainland"
+format:
+  revealjs:
+   theme: solarized
+editor: visual
+---
+
+## American Exceptionalism & the U.S. Constitution
+
+![](dc.png)
+
+## How? The U.S. Constitution and War
+
+::::: columns
+::: {.column width="40%"}
+-   Enumerated Powers
+    -   Article 1, Section 8
+:::
+
+::: {.column width="60%"}
+![](4-5.png){width="8in"}
+:::
+:::::
+
+## Why? The rally 'round the flag effect
+
+::::: columns
+::: {.column width="50%"}
+![](nyt1.png)
+:::
+
+::: {.column width="50%"}
+![](approval.jpg)
+:::
+:::::
+
+## The 2026 Midterm Elections: House
+
+![](house.png)
+
+## The 2026 Midterm Elections: Senate
+
+![](senate.png)
+
+## Texas!!!
+
+![](tx2.png)
+
+## 
+
+![](tx1.png)
+
+## 
+
+{{< video https://youtu.be/6Ym_zikybGk?si=FO0YNL2yHi-jn6zV width="800" height="600" >}}
